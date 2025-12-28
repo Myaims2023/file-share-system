@@ -1,0 +1,228 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Rich Black Shades Palette */
+    --background: 0 0% 6%;          /* Deep charcoal */
+    --foreground: 0 0% 88%;         /* Light gray for contrast */
+
+    --card: 0 0% 9%;                /* Rich black */
+    --card-foreground: 0 0% 92%;    /* Off-white */
+    --card-hover: 0 0% 12%;         /* Darker charcoal */
+
+    --popover: 0 0% 7%;             /* Deep black */
+    --popover-foreground: 0 0% 90%;
+
+    /* Accent Colors on Black Base */
+    --primary: 240 6% 25%;          /* Dark slate */
+    --primary-hover: 240 6% 30%;    /* Lighter slate */
+    --primary-foreground: 0 0% 95%; /* Near white */
+
+    --secondary: 0 0% 15%;          /* Charcoal gray */
+    --secondary-hover: 0 0% 18%;    /* Lighter charcoal */
+    --secondary-foreground: 0 0% 85%;
+
+    /* Subtle Black Variations */
+    --muted: 0 0% 13%;              /* Dark muted */
+    --muted-foreground: 0 0% 60%;   /* Medium gray */
+
+    --accent: 0 0% 20%;             /* Warm black */
+    --accent-foreground: 0 0% 90%;
+
+    /* Status in Black Shades */
+    --success: 120 5% 18%;          /* Dark forest */
+    --success-foreground: 120 30% 75%;
+    
+    --warning: 45 8% 22%;           /* Dark bronze */
+    --warning-foreground: 45 50% 80%;
+
+    --destructive: 0 8% 22%;        /* Dark crimson */
+    --destructive-foreground: 0 50% 80%;
+
+    /* Refined Black Borders & Inputs */
+    --border: 0 0% 22%;             /* Soft border */
+    --input: 0 0% 11%;              /* Input black */
+    --ring: 240 6% 35%;             /* Focus ring */
+
+    --radius: 0.5rem;
+
+    /* Sidebar Black Variations */
+    --sidebar-background: 0 0% 8%;
+    --sidebar-foreground: 0 0% 85%;
+    --sidebar-primary: 240 6% 25%;
+    --sidebar-primary-foreground: 0 0% 95%;
+    --sidebar-accent: 0 0% 18%;
+    --sidebar-accent-foreground: 0 0% 88%;
+    --sidebar-border: 0 0% 20%;
+    --sidebar-ring: 240 6% 35%;
+
+    /* Extended Black Palette */
+    --black-100: 0 0% 4%;           /* Ultra deep */
+    --black-200: 0 0% 8%;           /* Very deep */
+    --black-300: 0 0% 12%;          /* Deep */
+    --black-400: 0 0% 16%;          /* Dark */
+    --black-500: 0 0% 20%;          /* Medium dark */
+    --black-600: 0 0% 24%;          /* Medium */
+    --black-700: 0 0% 28%;          /* Light dark */
+    --black-800: 0 0% 35%;          /* Lighter */
+    --black-900: 0 0% 45%;          /* Light gray */
+  }
+
+  .dark {
+    /* Vibrant Professional Theme */
+    --background: 222 47% 5%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 47% 8%;
+    --card-foreground: 210 40% 98%;
+    --card-hover: 222 47% 12%;
+
+    --popover: 222 47% 9%;
+    --popover-foreground: 210 40% 98%;
+
+    /* Vivid Primary - Electric Purple */
+    --primary: 271 91% 65%;
+    --primary-hover: 271 91% 70%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 280 91% 75%;
+
+    /* Electric Blue Secondary */
+    --secondary: 217 91% 60%;
+    --secondary-hover: 217 91% 65%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Hot Pink Accent */
+    --accent: 340 82% 62%;
+    --accent-hover: 340 82% 67%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Neon Yellow Tertiary */
+    --tertiary: 52 98% 65%;
+    --tertiary-hover: 52 98% 70%;
+    --tertiary-foreground: 222 47% 5%;
+
+    /* Muted with color hint */
+    --muted: 222 47% 18%;
+    --muted-foreground: 215 20% 75%;
+    --muted-hover: 222 47% 22%;
+
+    /* Vibrant Status Colors */
+    --success: 142 76% 55%;
+    --success-foreground: 0 0% 100%;
+    --success-glow: 142 76% 70%;
+    
+    --warning: 38 92% 60%;
+    --warning-foreground: 0 0% 100%;
+    --warning-glow: 38 92% 75%;
+
+    --destructive: 0 84% 65%;
+    --destructive-foreground: 0 0% 100%;
+    --destructive-glow: 0 84% 80%;
+
+    --border: 222 47% 20%;
+    --input: 222 47% 12%;
+    --ring: 271 91% 65%;
+
+    /* Dynamic Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(271 91% 65%), hsl(217 91% 60%));
+    --gradient-secondary: linear-gradient(135deg, hsl(217 91% 60%), hsl(340 82% 62%));
+    --gradient-accent: linear-gradient(135deg, hsl(340 82% 62%), hsl(271 91% 65%));
+    --gradient-rainbow: linear-gradient(135deg, hsl(271 91% 65%), hsl(217 91% 60%), hsl(340 82% 62%), hsl(52 98% 65%));
+    --gradient-background: linear-gradient(180deg, hsl(222 47% 5%), hsl(222 47% 8%));
+
+    /* Enhanced Glow Effects */
+    --glow-primary: 0 0 40px hsl(271 91% 65% / 0.4), 0 0 80px hsl(271 91% 65% / 0.2);
+    --glow-secondary: 0 0 40px hsl(217 91% 60% / 0.4), 0 0 80px hsl(217 91% 60% / 0.2);
+    --glow-accent: 0 0 40px hsl(340 82% 62% / 0.4), 0 0 80px hsl(340 82% 62% / 0.2);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply dark;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+@layer components {
+  /* Corporate Card Hover Animation */
+  .card-hover {
+    @apply transition-all duration-300 hover:bg-card-hover hover:shadow-lg;
+  }
+  
+  /* Professional Button Hover */
+  .btn-hover {
+    @apply transition-all duration-200 hover:shadow-md active:scale-95;
+  }
+  
+  /* Fade In Animation */
+  .fade-in {
+    @apply animate-fade-in;
+  }
+  
+  /* Slide Up Animation */
+  .slide-up {
+    @apply animate-slide-up;
+  }
+
+  .gradient-bg {
+    background: var(--gradient-rainbow);
+  }
+
+  .gradient-text {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .glass-card {
+    @apply bg-card/50 backdrop-blur-xl border border-primary/20 shadow-glow-primary;
+  }
+
+  .animated-border {
+    position: relative;
+    background: hsl(var(--card));
+    border: 2px solid transparent;
+    background-clip: padding-box;
+  }
+
+  .animated-border::before {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    background: var(--gradient-primary);
+    border-radius: inherit;
+    z-index: -1;
+  }
+
+  .neon-glow {
+    box-shadow: var(--glow-primary);
+    transition: box-shadow 0.3s ease;
+  }
+
+  .neon-glow:hover {
+    box-shadow: 0 0 60px hsl(271 91% 65% / 0.6), 0 0 100px hsl(271 91% 65% / 0.3);
+  }
+}
